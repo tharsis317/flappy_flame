@@ -1,0 +1,42 @@
+name: flappy_flame
+description: "Clone de flappyBird con Flame"
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  flame: ^1.30.1
+  # flame_audio: ^2.11.12 
+  cupertino_icons: ^1.0.8
+  flutter_launcher_icons: ^0.14.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/bird/
+    - assets/images/pipes/
+    - assets/images/background/
+    - assets/images/ground/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/favicon.ico"
+  min_sdk_android: 21 # android min sdk min:16, default 21
+
